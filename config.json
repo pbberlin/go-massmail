@@ -157,10 +157,15 @@
         "bounce":  "noreply@zew.de",
 
         "test_recipients": [
-          "peter.buchmann.68@gmail.com",
-          "annette.gilsa@zew.de"
+          "peter.buchmann.68@gmail.com"
         ],
         "xx-test_recipients": [
+          "lora.pavlova@zew.de",
+          "annette.gilsa@zew.de",
+          "Anna-Lena.Herforth@zew.de",
+          "peter.buchmann@zew.de",
+
+
           "ping@tools.mxtoolbox.com",
           "peter.buchmann@web.de",
           "peter.buchmann@zew.de",
@@ -358,7 +363,14 @@
           "month":  11,
           "closing_date_preliminary": "2026-11-13T17:00:00+02:00",
           "closing_date_last_due":    "2026-11-16T17:00:00+02:00"
+        },
+        {
+          "year": 2026,
+          "month":  12,
+          "closing_date_preliminary": "2026-12-11T17:00:00+02:00",
+          "closing_date_last_due":    "2026-12-14T17:00:00+02:00"
         }
+
 
 
 
@@ -567,7 +579,7 @@
         {
           "name": "christmas",
           "description":     "christmas",
-          "execution_time":  "2025-12-22T09:00:00+02:00",
+          "execution_time":  "2026-12-08T09:00:00+02:00",
           "html": true,
           "url": {
             "URL": "http://fmt-2020.zew.local/fmt/individualbericht-curl.php?mode=invitation",
@@ -576,27 +588,14 @@
           },
           "attachments": [
             {
-              "label": "christmas-2025.gif",
-              "filename": "./x-html-inline/christmas-2025-de.gif",
+              "label": "christmas-2026.jpg",
+              "filename": "./x-html-inline/christmas-2026-de.jpg",
               "language": "de",
               "inline": true
             },
             {
-              "label": "christmas-2025.gif",
-              "filename": "./x-html-inline/christmas-2025-en.gif",
-              "language": "en",
-              "inline": true
-            },
-
-            {
-              "label": "ZEW-Standpunkte.pdf",
-              "filename": "./x-html-inline/ZEW-Standpunkte.pdf",
-              "language": "de",
-              "inline": true
-            },
-            {
-              "label": "ZEW-perspectives (German language).pdf",
-              "filename": "./x-html-inline/ZEW-Standpunkte.pdf",
+              "label": "christmas-2026.jpg",
+              "filename": "./x-html-inline/christmas-2026-en.jpg",
               "language": "en",
               "inline": true
             }
@@ -607,7 +606,7 @@
         {
           "name": "invitation",
           "description": "Montag",
-          "execution_time": "2026-11-09T08:00:00+02:00",
+          "execution_time": "2026-12-07T08:00:00+02:00",
           "relay_host":        "inxmail.smtp",
           "xx2-relay_host":   "email.zew.de",
           "xx3-relay_host":   "smtp.office365.com",
